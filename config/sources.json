@@ -1,0 +1,122 @@
+{
+  "account_reference": {
+    "name": "AI组织进化论",
+    "sample_article": "https://mp.weixin.qq.com/s/9LhRJKFHbdzq8nU8z-hPrA",
+    "positioning": "AI时代组织转型、人机协同、管理者视角"
+  },
+  "priority_tiers": {
+    "P0": "每篇必查、可结构化抓取",
+    "P1": "主题深挖、案例/PPT拆解",
+    "P2": "背景补充、偶尔引用"
+  },
+  "sources": [
+    {
+      "id": "business-insider",
+      "name": "Business Insider",
+      "tier": "P0",
+      "type": "科技商业快讯",
+      "url": "https://www.businessinsider.com/",
+      "use_cases": ["大厂薪酬", "H-1B数据解读", "组织人才趋势"],
+      "notes": "参考文直接引用BI + DOL H-1B数据"
+    },
+    {
+      "id": "dol-h1b",
+      "name": "U.S. DOL OFLC Performance Data",
+      "tier": "P0",
+      "type": "政府公开数据",
+      "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+      "use_cases": ["岗位薪资区间", "签证招聘对比"],
+      "notes": "可下载全量Excel，适合数据型图文"
+    },
+    {
+      "id": "mckinsey-agentic",
+      "name": "McKinsey — The Agentic Organization",
+      "tier": "P0",
+      "type": "咨询报告",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/the-agentic-organization-contours-of-the-next-paradigm-for-the-ai-era",
+      "use_cases": ["智能体组织", "五支柱框架", "人机团队规模"],
+      "notes": "与公众号「含PPT」长文高度契合"
+    },
+    {
+      "id": "bcg-ai-first",
+      "name": "BCG — AI-First Organization",
+      "tier": "P1",
+      "type": "白皮书/PDF",
+      "url": "https://media-publications.bcg.com/AI-First-Organization.pdf",
+      "use_cases": ["AI组织进化论", "模块化平台", "生产力倍数"],
+      "notes": "账号名与BCG报告标题同源，适合框架型文章"
+    },
+    {
+      "id": "google-cloud-agents",
+      "name": "Google Cloud — Generative AI Agents / 185-321 Cases",
+      "tier": "P1",
+      "type": "厂商案例库",
+      "url": "https://cloud.google.com/",
+      "use_cases": ["六大Agent场景", "谷歌组织机制", "落地图谱"],
+      "notes": "对应「案例PPT｜谷歌最新六大机制」类文章"
+    },
+    {
+      "id": "google-agent-whitepaper",
+      "name": "Google — Agents Whitepaper (Vertex AI)",
+      "tier": "P1",
+      "type": "技术白皮书",
+      "use_cases": ["Agent架构", "ReAct/工具调用", "人机协同流程"],
+      "notes": "适合「如何领导AI和人」方法论文"
+    },
+    {
+      "id": "openai-anthropic-nvidia",
+      "name": "OpenAI / Anthropic / NVIDIA 官方博客与招聘页",
+      "tier": "P1",
+      "type": "公司一手信息",
+      "use_cases": ["人才战略对比", "AI基础设施叙事"],
+      "notes": "快讯类文章用于横向对比"
+    },
+    {
+      "id": "harvard-business-review",
+      "name": "Harvard Business Review",
+      "tier": "P2",
+      "type": "管理思想",
+      "use_cases": ["领导力", "组织设计 SET 模型"],
+      "notes": "偏理念，作「几点思考」升华"
+    },
+    {
+      "id": "academic-cycle-deepseek",
+      "name": "DeepSeek / 学术循环型组织讨论",
+      "tier": "P2",
+      "type": "行业观察",
+      "use_cases": ["组织创新案例", "研发组织形态"],
+      "notes": "同类公众号常写，可作选题池"
+    },
+    {
+      "id": "qq-tech-news",
+      "name": "腾讯新闻等中文科技媒体",
+      "tier": "P2",
+      "type": "二次解读",
+      "url": "https://news.qq.com/",
+      "use_cases": ["麦肯锡/BCG报告中文导读"],
+      "notes": "抓取快、适合日更流水线"
+    }
+  ],
+  "content_types": [
+    {
+      "type": "快讯解读型",
+      "signals": ["昨天XX发布", "豪！/重磅", "具体数字", "文末链接"],
+      "primary_sources": ["business-insider", "dol-h1b"]
+    },
+    {
+      "type": "框架拆解型（含PPT）",
+      "signals": ["案例PPT｜", "一文说透", "五种模式", "六大机制"],
+      "primary_sources": ["mckinsey-agentic", "bcg-ai-first", "google-cloud-agents"]
+    },
+    {
+      "type": "组织范式型",
+      "signals": ["认知型组织", "智能体组织", "AI原生团队"],
+      "primary_sources": ["mckinsey-agentic", "bcg-ai-first"]
+    },
+    {
+      "type": "人才与协同型",
+      "signals": ["如何培养人才", "人机协同", "领导力"],
+      "primary_sources": ["google-agent-whitepaper", "dol-h1b", "mckinsey-agentic"]
+    }
+  ]
+}
